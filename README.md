@@ -30,7 +30,7 @@ ShyCore é o motor; Shiy é a família de modelos e perfis neurais. A origem dos
 | CUDA C++ | Operações GPU, buffers residentes e fusão de kernels. |
 | Python | Referência matemática, experimentos, avaliação e treinamento. |
 
-A composição já possui testes isolados em hardware real. A integração de todos os componentes ainda está em desenvolvimento. O caminho operacional de transição utiliza llama.cpp e GGML; o motor independente é uma frente separada, com validações próprias.
+O ShyCore combina implementações neurais próprias em uma arquitetura híbrida. A comunicação entre linguagens, o carregamento de modelos, a amostragem e operações CPU/GPU já possuem validações experimentais em hardware real. A integração completa do núcleo independente continua em desenvolvimento.
 
 ![Fluxo de inferência](assets/fluxo-neural.svg)
 
@@ -40,7 +40,7 @@ A composição já possui testes isolados em hardware real. A integração de to
 
 ![Mockup do Studio](assets/studio.svg)
 
-Interface gráfica independente para executar modelos locais. Uma primeira implementação web local foi iniciada no projeto privado, com chat, histórico temporário, cancelamento, limite de geração e métricas. A inferência real do Studio e o empacotamento ainda precisam ser validados.
+Interface gráfica independente para executar modelos locais. Uma primeira implementação web local foi iniciada no projeto privado, com chat, histórico temporário, cancelamento, limite de geração e métricas. A primeira distribuição pública será condicionada à integração e validação com o núcleo independente do ShyCore, além dos testes de inferência e empacotamento.
 
 O objetivo é permitir que qualquer usuário de um modelo suportado utilize o motor sem ter acesso à Shiyori pessoal. O mockup é conceitual, não uma captura de execução.
 
