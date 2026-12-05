@@ -34,4 +34,4 @@ O suporte a cada arquitetura deve ser comprovado. GGUF é um formato de armazena
 
 ## Próximos passos
 
-Validação real do protótipo, isolamento das dependências, integração progressiva ao motor independente, empacotamento desktop e testes em instalação limpa. A liberação pública depende desses critérios, sem data prometida.
+Validação real do protótipo, isolamento das dependências, integração progressiva ao motor independente, empacotamento desktop e testes em instalação limpa. A liberação pública do produto independente depende desses critérios e da integração validada com o núcleo próprio, sem data prometida. Consulte a [nota de procedência técnica](procedencia.md) para o estado do protótipo interno.
