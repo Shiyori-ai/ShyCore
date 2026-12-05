@@ -40,7 +40,7 @@ O ShyCore combina implementações neurais próprias em uma arquitetura híbrida
 
 ![Mockup do Studio](assets/studio.svg)
 
-Interface gráfica independente para executar modelos locais. Uma primeira implementação web local foi iniciada no projeto privado, com chat, histórico temporário, cancelamento, limite de geração e métricas. A primeira distribuição pública será condicionada à integração e validação com o núcleo independente do ShyCore, além dos testes de inferência e empacotamento.
+Interface gráfica independente para executar modelos locais. O protótipo web privado já inclui chat com transmissão incremental, perfis de personalidade, catálogo externo experimental, downloads com verificação de integridade, telemetria disponível e histórico de medições. Foi implementada uma ligação experimental ao núcleo próprio CPU de referência. A distribuição pública continua condicionada à homologação da inferência, compatibilidade e empacotamento.
 
 O objetivo é permitir que qualquer usuário de um modelo suportado utilize o motor sem ter acesso à Shiyori pessoal. O mockup é conceitual, não uma captura de execução.
 
