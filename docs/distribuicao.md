@@ -15,7 +15,7 @@ O objetivo é distribuir somente os componentes compilados necessários à infer
 
 ## Critérios de liberação
 
-1. Validar a inferência real e os casos de erro nas plataformas anunciadas.
+1. Validar a integração do Studio com o núcleo próprio do ShyCore, a inferência real e os casos de erro nas plataformas anunciadas. Não apresentar um backend de transição como distribuição do motor independente.
 2. Auditar dependências, licenças e atribuições; cumprir as obrigações de redistribuição aplicáveis.
 3. Inspecionar a composição do pacote e excluir módulos privados, dados e segredos.
 4. Testar instalação limpa, abertura de modelo local e encerramento seguro.
