@@ -18,7 +18,7 @@ GGUF é um formato de armazenamento, não uma garantia de execução de qualquer
 
 Uma versão só poderá declarar suporte quando passar por testes de carregamento, tokenização, prefill, decode, critérios de parada, contexto, precisão e estabilidade nos backends anunciados.
 
-O caminho de transição utiliza llama.cpp/GGML; o caminho independente permanece em pesquisa. A existência de suporte em uma dependência não implica suporte na interface Studio nem no novo núcleo independente.
+O núcleo independente permanece em desenvolvimento. A compatibilidade de uma arquitetura precisa ser comprovada no próprio ShyCore; não será presumida a partir de referências externas.
 
 ## Hardware
 
