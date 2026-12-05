@@ -10,7 +10,7 @@ O Studio é uma nova frente do projeto criado por [Elias (Myster)](https://githu
 
 ## Estado de desenvolvimento — 05/12/2026
 
-Uma primeira implementação privada foi iniciada, com interface web local, adaptador isolado da ABI de transição, chat, histórico temporário, cancelamento cooperativo e métricas. A versão inicial é limitada ao perfil Qwen MoE qwen35moe; ainda exige testes reais de inferência, interface e distribuição.
+O protótipo privado possui interface web local, chat com texto incremental e progresso de entrada, cancelamento cooperativo, catálogo de modelos externos, downloads com verificação SHA-256, editor de personalidades, métricas e histórico exportável. Um adaptador experimental liga a interface ao núcleo próprio CPU de referência. Seis testes isolados de contrato passaram; a inferência real através da interface, compatibilidade dos modelos do catálogo, GPU e empacotamento ainda não foram homologados.
 
 **Não há instalador ou binário público disponível nesta etapa.** O mockup é conceitual, não uma captura de uma execução validada.
 
@@ -24,7 +24,7 @@ Uma primeira implementação privada foi iniciada, com interface web local, adap
 | Server | API local de inferência para aplicações externas. |
 | SDK | Contratos e bibliotecas compiladas para integração por desenvolvedores. |
 
-CLI, Server compatível com OpenAI, SDK, catálogo de modelos, telemetria avançada e aplicação desktop empacotada são metas, não produtos já disponibilizados.
+O catálogo inicial tem quatro candidatos externos, com licença e integridade verificadas nas fontes; a execução deles ainda não é homologada. A telemetria registra CPU/RAM e, quando disponíveis, sensores NVIDIA. A personalidade é configurada por instruções e preferências locais, sem alterar os pesos. CLI, Server compatível com OpenAI, SDK, benchmark controlado e aplicação desktop empacotada continuam metas, não produtos já disponibilizados.
 
 ## Distribuição
 
