@@ -64,7 +64,7 @@ Em um ensaio de 128 tokens, a variante experimental com staging persistente redu
 
 ## Compatibilidade
 
-O perfil inicial de pesquisa é Qwen MoE. O objetivo é expandir para diferentes famílias de modelos, com suporte comprovado arquitetura por arquitetura. Um arquivo GGUF, por si só, não assegura compatibilidade.
+O ShyCore está sendo desenvolvido com uma arquitetura neural modular, projetada para suportar diferentes famílias de modelos, arquiteturas densas e MoE, múltiplos formatos de pesos e estratégias de quantização. A compatibilidade será ampliada progressivamente mediante validações de precisão, desempenho e estabilidade.
 
 [Matriz de compatibilidade →](docs/compatibilidade.md)
 
