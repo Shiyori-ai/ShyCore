@@ -9,9 +9,11 @@ Estado de referência: 05/12/2026. Não há datas prometidas.
 | Identidade pública e documentação | Publicadas. |
 | ABI híbrida experimental | Testes isolados C/C++/Rust/CUDA registrados. |
 | Núcleo independente | Inferência CPU/CUDA experimental; paridade e desempenho em pesquisa. |
-| Studio web local | Primeira implementação privada; testes reais pendentes. |
-| Gerenciador de modelos | Planejado. |
-| Streaming e parâmetros configuráveis | Planejados para o Studio. |
+| Studio web local | Adaptador CPU próprio experimental, chat e streaming; seis testes isolados aprovados, inferência real pendente. |
+| Gerenciador de modelos | Catálogo externo e transferência implementados no protótipo; homologação de modelos e downloads reais pendentes. |
+| Personalidade | Perfis locais e prévia implementados; validação real pendente. |
+| Streaming e parâmetros configuráveis | Streaming implementado; teste ponta a ponta e parâmetros avançados pendentes. |
+| Hardware e laboratório | Coleta de CPU/RAM e sensores NVIDIA disponíveis, histórico e exportação; validação integral pendente. |
 | Desktop Windows/Linux | Empacotamento e testes pendentes. |
 | API de inferência pública, CLI e SDK | Planejados. |
 | Outras arquiteturas | Implementação e homologação pendentes. |
