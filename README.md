@@ -1,7 +1,83 @@
-# ShyCore
+<div align="center">
 
-**Hybrid Neural Inference Engine**
+![ShyCore — motor neural híbrido](assets/capa.svg)
 
-Motor neural local desenvolvido por [Elias (Myster)](https://github.com/Im-Myster), tecnologia que impulsiona a [Shiyori](https://github.com/Shiyori-ai).
+**Infraestrutura de inferência neural local, construída para evoluir.**
 
-Este é o repositório oficial de documentação e futuras distribuições compiladas do ShyCore e ShyCore Studio. O código-fonte permanece privado. Projeto em desenvolvimento, ainda sem versão pública para download.
+Motor híbrido · CPU e GPU · Arquitetura multilíngue · Studio
+
+[Arquitetura](docs/arquitetura.md) · [Laboratório](docs/pesquisa-neural.md) · [Studio](docs/studio.md) · [Compatibilidade](docs/compatibilidade.md) · [Roadmap](ROADMAP.md) · [Releases](https://github.com/Shiyori-ai/ShyCore/releases)
+
+**Em desenvolvimento — sem versão pública para download**
+
+</div>
+
+## O que é ShyCore?
+
+ShyCore é o motor neural desenvolvido por **[Elias (Myster)](https://github.com/Im-Myster)** para sustentar a inteligência artificial pessoal [Shiyori](https://github.com/Shiyori-ai). A proposta é evoluir para uma infraestrutura independente de inferência, capaz de executar modelos compatíveis do próprio usuário sem depender da personalidade, memória ou ferramentas privadas da Shiyori.
+
+ShyCore é o motor; Shiy é a família de modelos e perfis neurais. A origem dos pesos deve ser identificada separadamente.
+
+## Engenharia híbrida
+
+![Arquitetura multilíngue](assets/motor-hibrido.svg)
+
+| Tecnologia | Responsabilidade na engenharia |
+|---|---|
+| C | ABI e interoperabilidade nativa. |
+| C++ | Tensores, projeções, operações matemáticas e núcleo CPU. |
+| Rust | Carregamento GGUF, amostragem e contratos de memória. |
+| CUDA C++ | Operações GPU, buffers residentes e fusão de kernels. |
+| Python | Referência matemática, experimentos, avaliação e treinamento. |
+
+A composição já possui testes isolados em hardware real. A integração de todos os componentes ainda está em desenvolvimento. O caminho operacional de transição utiliza llama.cpp e GGML; o motor independente é uma frente separada, com validações próprias.
+
+![Fluxo de inferência](assets/fluxo-neural.svg)
+
+[Entenda a arquitetura, tokenização, atenção, recorrência, quantização e MoE →](docs/arquitetura.md)
+
+## ShyCore Studio
+
+![Mockup do Studio](assets/studio.svg)
+
+Interface gráfica independente para executar modelos locais. Uma primeira implementação web local foi iniciada no projeto privado, com chat, histórico temporário, cancelamento, limite de geração e métricas. A inferência real do Studio e o empacotamento ainda precisam ser validados.
+
+O objetivo é permitir que qualquer usuário de um modelo suportado utilize o motor sem ter acesso à Shiyori pessoal. O mockup é conceitual, não uma captura de execução.
+
+| Produto | Finalidade | Estado |
+|---|---|---|
+| ShyCore Runtime | Motor de inferência | Em desenvolvimento |
+| ShyCore Studio | Interface gráfica | Protótipo privado |
+| ShyCore CLI | Terminal | Planejado |
+| ShyCore Server | API local para outras aplicações | Planejado |
+| ShyCore SDK | Integração por desenvolvedores | Planejado |
+
+[Conheça o Studio →](docs/studio.md)
+
+## Pesquisa e desempenho
+
+![Experimento de prefill](assets/pesquisa.svg)
+
+Em um ensaio de 128 tokens, a variante experimental com staging persistente reduziu a mediana de prefill de 44,55 s para 29,50 s frente ao processamento escalar. A igualdade interna dos logits foi registrada nesse cenário. Não é benchmark geral de geração nem garantia de equivalência ao motor de transição.
+
+[Metodologia, resultados e limitações →](docs/pesquisa-neural.md)
+
+## Compatibilidade
+
+O perfil inicial de pesquisa é Qwen MoE. O objetivo é expandir para diferentes famílias de modelos, com suporte comprovado arquitetura por arquitetura. Um arquivo GGUF, por si só, não assegura compatibilidade.
+
+[Matriz de compatibilidade →](docs/compatibilidade.md)
+
+## Downloads e código-fonte
+
+**Não há versão instalável publicada nesta etapa.** Quando houver uma release validada, ela será publicada na [área oficial de Releases](https://github.com/Shiyori-ai/ShyCore/releases).
+
+Este é o repositório público oficial de documentação e futura distribuição de binários. Não contém o código-fonte do motor, pesos privados, ferramentas da Shiyori, credenciais ou dados pessoais. As obrigações de licenças e atribuições das dependências serão observadas antes de distribuir os binários.
+
+[Política de distribuição →](docs/distribuicao.md) · [Histórico](CHANGELOG.md) · [Roteiro](ROADMAP.md)
+
+<div align="center">
+
+**ShyCore** · Tecnologia da [Shiyori](https://github.com/Shiyori-ai) · Criado por [Elias / Myster](https://github.com/Im-Myster)
+
+</div>
